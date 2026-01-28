@@ -1,0 +1,38 @@
+﻿Daniel Hernández
+Software Developer 
+	Guadalajara Jalisco México
+44860
+(+52) 3316952215
+contact@dann-herz.lat
+	Experience
+Bionova Laboratorios, Guadalajara Jal. México  — Operations Process Control Coordinator
+October 2019- August 2021
+
+
+* I enhanced the month report flow creating  a system to generate with excel data the month report for production saving more than 1 week of manual data analysis in only 1 hour every month.
+* The check of performance of my team was automated in a dashboard with all the info needed giving faster improvements and feedback to my team and we improved productivity nearly 200%.
+* I give some capacitations one to one in the use of office technologies to a variety of members of the company.
+Control Hub, Zapopan Jal. México  — QA Engineer
+February 2022- April 2024
+* I created some automated programs for testing the main flow of the app saving hours of manual work.
+* I had the initiative, with the permission of the CEO, to improve  the company security by creating scripts to automatically attack the company software in a secure environment and I broke the system a variety of times sending the points to fix and where and why to the team. I enjoyed that automation.
+* I give capacitations and by initiative improve the ToDo table for the team to be more organized in the Agile methodology already implemented.
+
+
+EDUCACIÓN
+Industrial Chemist, CETI — Tecnólogo Químico Industrial
+2013 - 2017
+
+PROYECTOS
+Various Projects:  If you want to see them, check this link of my site   https//:localhost:4000
+	HABILIDADES
+* Coding in Javascript, Typescript, Golang, Python, and Scheme languages, and frameworks like React, Svelte, SolidJs
+* Adaptability to any software language of the team and methodology
+* Very accustomed to use IA in the workflow and make code reviews and creating attractive and secure architecture apps fast with 3 years of experience iterating my workflow with IA.
+RECONOCIMIENTOS
+Al least 40 courses of software with diploma and verifiable.
+2nd Place in National Level in science and technology, and 2nd in the International competition in the same category. 
+IDIOMAS
+English and Spanish, learning Chinese and Russian language
+
+MY SITE
